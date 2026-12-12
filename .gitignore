@@ -1,0 +1,32 @@
+# === 禁止提交真实素材（合规红线）===
+input/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wav
+*.jpg
+*.jpeg
+*.png
+!assets/demo_*.png
+!assets/demo_*.jpg
+
+# === 模型与大文件（用户自行下载）===
+models/
+*.onnx
+*.zip
+
+# === 生成物与缓存 ===
+work/
+output/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+*.part
+
+# === 虚拟环境 ===
+venv/
+.venv/
+env/

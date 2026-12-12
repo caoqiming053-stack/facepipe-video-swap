@@ -1,0 +1,6 @@
+onnxruntime==1.32.0
+insightface==2.1
+opencv-python-headless==5.1.0.95
+av==19.0.2
+numpy==2.5.5
+imageio-ffmpeg==0.8.2
